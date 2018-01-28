@@ -1,1 +1,4 @@
-Welcome to the FrMaya wiki!
+Welcome to the **FrMaya** - the open-source Maya python tools
+
+
+
