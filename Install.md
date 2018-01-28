@@ -16,4 +16,4 @@ Open userSetup.txt file and change <username> on line 4 according to your userna
 Save the file and rename file extension from .txt to .py
 
 ## Step 6
-Now FrMaya menubar should be showed on your maya when you launch maya
+Now FrMaya menubar should be showed when you launch maya
