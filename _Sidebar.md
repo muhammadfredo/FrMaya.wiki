@@ -4,4 +4,6 @@
 
 **Tools**
   * Rigging
-  * FR Rigging Tool
+
+**Core API**
+  * FrRigging
