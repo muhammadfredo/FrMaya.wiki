@@ -1,3 +1,3 @@
 **Getting started**
 
-  * Install
+  * [Install](https://github.com/muhammadfredo/FrMaya/wiki/Install)
