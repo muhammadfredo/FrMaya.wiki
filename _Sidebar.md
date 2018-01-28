@@ -3,4 +3,5 @@
   * [Install](https://github.com/muhammadfredo/FrMaya/wiki/Install)
 
 **Tools**
- * FR Rigging Tool
+  Rigging
+    * FR Rigging Tool
