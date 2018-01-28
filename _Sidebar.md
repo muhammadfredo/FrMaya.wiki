@@ -1,9 +1,10 @@
 **Getting started**
   * [Home](https://github.com/muhammadfredo/FrMaya/wiki)
   * [Install](https://github.com/muhammadfredo/FrMaya/wiki/Install)
-
-**Core API**
-  * FrRigging
+  * General
 
 **Tools**
   * FR Rigging Tool
+
+**Core API**
+  * FrRigging
